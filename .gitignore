@@ -1,0 +1,13 @@
+# Ignore zip archives and common video file formats
+*.zip
+# Video files
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.flv
+*.wmv
+*.webm
+*.m4v
+*.mpg
+*.mpeg
